@@ -1,6 +1,7 @@
 # Sanity Visual Option List
 
-> This is a **Sanity Studio v3** plugin.
+> This is a **Sanity Studio v6 and v7** plugin.
+> For Studio v3, v4 and v5, use version 3 of this plugin.
 > For the v2 version, please refer to the [v2-branch](https://github.com/fractaldimensions/sanity-plugin-visual-options/tree/studio-v2/).
 
 [![NPM Version][npm-image]][npm-url]

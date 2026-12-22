@@ -1,6 +1,7 @@
 import PropTypes from 'prop-types'
 import React from 'react'
-import {FormField, set, unset} from 'sanity'
+import {set, unset} from 'sanity'
+import {FormField} from 'sanity/_dangerously_use_private_internals_that_do_not_follow_semver/lazy'
 
 import {getVisualOptionsFromSchemaType} from '../normalizeVisualOptionsSchema'
 import VisualOptions from './VisualOptions'

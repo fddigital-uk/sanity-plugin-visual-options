@@ -2,7 +2,7 @@ import React from 'react'
 
 import VisualOptionsItem from './VisualOptionsItem'
 
-import styles from './VisualOptions.css'
+import * as styles from './VisualOptions.module.css'
 
 class VisualOptions extends React.Component {
   focus() {
