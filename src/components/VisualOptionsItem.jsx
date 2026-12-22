@@ -1,6 +1,6 @@
 import React from 'react'
 
-import styles from './VisualOptions.css'
+import * as styles from './VisualOptions.module.css'
 
 class VisualOptionsItem extends React.Component {
   render() {
